@@ -1,0 +1,21 @@
+[2025-11-20--18-00-14 INFO actix_server::builder] starting 5 workers
+[2025-11-20--18-00-14 INFO actix_server::server] Tokio runtime found; starting in existing Tokio runtime
+[2025-11-20--18-00-14 INFO actix_server::server] starting service: "actix-web-service-127.0.0.1:18488", workers: 5, listening on: 127.0.0.1:18488
+[2025-11-20--18-00-14 INFO parity_ws] Listening for new connections on 127.0.0.1:8900.
+[2025-11-20--18-00-15 INFO txtx::svm::deploy_program] Failure Recovery Info - An ephemeral authority account will be created and funded to write to the buffer account.
+[2025-11-20--18-00-15 INFO txtx::svm::deploy_program] Failure Recovery Info - Please save the following information in case the deployment fails and the account needs to be recovered:
+[2025-11-20--18-00-15 INFO txtx::svm::deploy_program] Failure Recovery Info - Ephemeral authority public key: 6z69LcvM1ZUwnixBJk6ziLZfti4Zeo9ytwtNojkzHxw7
+[2025-11-20--18-00-15 INFO txtx::svm::deploy_program] Failure Recovery Info - Ephemeral authority secret key: 5gPSVDLbswbgCQUpVoSeitD57455v3MMLbZgFE2gPV2yokLYsC4iziyMZ2WU3w45hqrkH4drUCQaeLNMmBTgob2D
+[2025-11-20--18-00-15 INFO txtx::svm::deploy_program] Account Created - Ephemeral authority account created and funded to write to buffer
+[2025-11-20--18-00-15 INFO txtx::svm::deploy_program] Failure Recovery Info - Creating program buffer account at pubkey 6tXppjFw7hdshXsYfKZk8YMLZjs1gDQ7Z8k9EvSKhegy
+[2025-11-20--18-00-15 INFO txtx::svm::deploy_program] Account Created - Program buffer account created
+[2025-11-20--18-00-17 INFO txtx::svm::deploy_program] Buffer Ready - Writing to buffer account is complete
+[2025-11-20--18-00-17 INFO txtx::svm::deploy_program] Program Created - Program CDDb5F916pWjevQ97tMEM5Zs5XCAfacZjqQXuaCtdFGL has been deployed
+[2025-11-20--18-00-17 INFO txtx::svm::deploy_program] Complete - Ephemeral authority account closed and leftover funds returned to payer
+[2025-11-20--18-00-27 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:52506.
+[2025-11-20--18-00-28 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:52510.
+[2025-11-20--18-03-19 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:52755.
+[2025-11-20--18-08-21 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:53126.
+[2025-11-20--18-08-23 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:53134.
+[2025-11-20--18-22-49 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:54306.
+[2025-11-20--18-22-51 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:54315.
